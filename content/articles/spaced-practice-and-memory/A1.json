@@ -1,0 +1,25 @@
+{
+  "id": "spaced-practice-and-memory",
+  "level": "A1",
+  "title": "Why Is Spaced Practice Better Than Cramming?",
+  "paragraphs": [
+    "We forget new things very fast. This is normal. It happens to everyone.",
+    "In 1885, a man named Hermann Ebbinghaus tested his own memory. He learned lists of strange words. Then he tested himself again and again.",
+    "He saw a clear pattern. We forget a lot at first. Later, we forget more slowly. But a short review helps us remember again.",
+    "So do not study everything in one night. Study a little today. Study again in two days. Then study again next week. This is called spaced practice."
+  ],
+  "questions": [
+    {
+      "q": "Who tested his own memory in 1885?",
+      "a": "Hermann Ebbinghaus."
+    },
+    {
+      "q": "When do we forget the most?",
+      "a": "At the start, soon after we learn."
+    },
+    {
+      "q": "What is spaced practice?",
+      "a": "Studying a little, with breaks between the study times."
+    }
+  ]
+}

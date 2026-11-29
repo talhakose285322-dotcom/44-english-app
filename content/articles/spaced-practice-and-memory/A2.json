@@ -1,0 +1,25 @@
+{
+  "id": "spaced-practice-and-memory",
+  "level": "A2",
+  "title": "Why Is Spaced Practice Better Than Cramming?",
+  "paragraphs": [
+    "Have you ever studied all night before an exam and forgotten everything a week later? This is very common. Our memory does not keep new information for long, unless we use it again.",
+    "In 1885, the German scientist Hermann Ebbinghaus studied this problem. He learned lists of nonsense words, such as \"WID\" and \"ZOF\", and tested himself after different amounts of time. He used himself as the only subject.",
+    "His results showed a curve. We forget quickly in the first hours and days, and then more slowly. Each time we review the words, though, we remember them better and for longer.",
+    "Later scientists found the same idea in many experiments. Studying in short sessions with gaps between them usually works better than studying everything at once. This is called the spacing effect. A good plan is to review new words after one day, after three days and after one week."
+  ],
+  "questions": [
+    {
+      "q": "What kind of words did Ebbinghaus learn?",
+      "a": "Nonsense words, such as WID and ZOF."
+    },
+    {
+      "q": "What does the forgetting curve show?",
+      "a": "We forget quickly at first and then more slowly."
+    },
+    {
+      "q": "What helps more than studying everything at once?",
+      "a": "Short study sessions with gaps between them."
+    }
+  ]
+}

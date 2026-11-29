@@ -1,0 +1,25 @@
+{
+  "id": "spaced-practice-and-memory",
+  "level": "B2",
+  "title": "Why Is Spaced Practice Better Than Cramming?",
+  "paragraphs": [
+    "Few study habits are as widespread, or as widely criticised, as cramming. Spending the night before an exam rereading notes feels efficient, because the material is fresh and familiarity creates a comforting illusion of knowledge. Yet more than a century of research suggests that this approach produces memories that fade surprisingly quickly.",
+    "The scientific story begins with Hermann Ebbinghaus, who published his study of memory in 1885. Using himself as the only participant, he learned lists of meaningless syllables, such as \"WID\" and \"ZOF\", and measured how much he retained after various intervals. The resulting forgetting curve showed that loss is steepest soon after learning and then gradually slows. He also observed that repeated study made the material easier to retain, which hinted at what we now call the spacing effect.",
+    "Modern research has confirmed and refined this hint. In a widely cited 2006 review, Nicholas Cepeda and colleagues analysed 317 experiments reported in 184 articles. Their main conclusion was that spacing helps, but that the best gap between study sessions depends on how long the information must be remembered: the longer the retention period, the longer the ideal gap. Spacing appears to help most with verbal information such as vocabulary, whereas the evidence for some other kinds of skill is less consistent.",
+    "Why spacing works is still debated. One plausible explanation is that when we have partly forgotten something, retrieving it again requires effort, and this effort strengthens the memory. Whatever the mechanism, the practical advice is clear, if limited by individual differences: instead of one long session, schedule several shorter ones, and review each item just before you expect to forget it."
+  ],
+  "questions": [
+    {
+      "q": "What did Ebbinghaus's forgetting curve show?",
+      "a": "Forgetting is fastest soon after learning and then slows down."
+    },
+    {
+      "q": "According to the 2006 review, what does the best gap depend on?",
+      "a": "On how long the information must be remembered."
+    },
+    {
+      "q": "Is the reason why spacing works fully understood?",
+      "a": "No, it is still debated."
+    }
+  ]
+}
