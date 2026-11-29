@@ -1,0 +1,25 @@
+{
+  "id": "spaced-practice-and-memory",
+  "level": "C2",
+  "title": "Why Is Spaced Practice Better Than Cramming?",
+  "paragraphs": [
+    "Cramming owes its persistence to a cognitive illusion: material reread the night before an assessment feels fluent, and fluency is routinely mistaken for mastery. That the feeling is deceptive has been evident to memory researchers since the nineteenth century, yet the habit has proved remarkably resistant to evidence.",
+    "The founding observations are those of Hermann Ebbinghaus, who in 1885, acting as his own sole participant, committed lists of nonsense syllables to memory and measured the savings in effort required to relearn them after varying delays. The curve he derived, steep in its early decline and ever flatter thereafter, has become a canonical result, and his remark that repetition retards forgetting contains, in embryo, the later literature on the spacing effect.",
+    "That literature is now vast. Cepeda and colleagues, synthesising 317 experiments in 2006, found that distributing study across time typically outperforms massing it, and that the interval which maximises retention scales with the length of the period over which the material must be retained. The qualifications deserve emphasis, however: the benefit is most consistent for verbal tasks, rather less so for other kinds of skill, and the mechanism responsible remains contested, with accounts variously invoking the effortful nature of retrieval and the variability of context.",
+    "What, then, is a learner to conclude? Not that more hours are required, but that the same hours are better distributed. A schedule of brief, recurring reviews, each placed at the moment when recall has become difficult but not impossible, trades the comfort of fluency for the harder, and more durable, work of remembering."
+  ],
+  "questions": [
+    {
+      "q": "What cognitive illusion sustains cramming?",
+      "a": "Fluency in the short term is mistaken for real mastery."
+    },
+    {
+      "q": "How does the best interval relate to the retention period, according to the 2006 synthesis?",
+      "a": "It grows longer as the period for which the material must be remembered grows longer."
+    },
+    {
+      "q": "What does the passage say about the mechanism behind spacing?",
+      "a": "It is still contested, with explanations such as effortful retrieval and variable context."
+    }
+  ]
+}

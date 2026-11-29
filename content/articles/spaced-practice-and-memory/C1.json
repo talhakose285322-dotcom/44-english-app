@@ -1,0 +1,25 @@
+{
+  "id": "spaced-practice-and-memory",
+  "level": "C1",
+  "title": "Why Is Spaced Practice Better Than Cramming?",
+  "paragraphs": [
+    "Cramming persists among students for an understandable reason: in the short term it appears to work. Rereading notes the night before an assessment generates a sense of fluency, which learners readily mistake for durable knowledge. A substantial body of evidence, however, indicates that such fluency is a poor predictor of what will still be remembered weeks later.",
+    "The empirical foundations of this conclusion were laid in 1885 by Hermann Ebbinghaus, who, serving as his own sole participant, memorised lists of nonsense syllables and recorded how much effort was needed to relearn them after varying delays. The resulting forgetting curve, with its steep initial decline followed by a gradual levelling off, remains one of the most frequently cited findings in the psychology of memory. Notably, Ebbinghaus also found that repetition slowed the rate of loss, an observation that anticipated the research on distributed practice.",
+    "That research has since become extensive. In their 2006 review of 317 experiments, Cepeda and colleagues demonstrated that distributing study across time generally yields better retention than massing it, and that the optimal interval between sessions lengthens as the required retention period increases. It should be noted, however, that these benefits are most robust for verbal material; for other kinds of skill, the evidence is more mixed, and the underlying mechanism is still a matter of debate.",
+    "The practical implications are nonetheless considerable. Learners who divide the same amount of study into several shorter, well-spaced sessions can expect, on average, to retain more than those who concentrate it into one. The additional effort of retrieving a partly forgotten item, far from being a drawback, appears to be precisely what consolidates it."
+  ],
+  "questions": [
+    {
+      "q": "Why does cramming seem to work?",
+      "a": "Rereading the material creates a sense of fluency in the short term."
+    },
+    {
+      "q": "What did Ebbinghaus observe about repetition?",
+      "a": "It slowed the rate at which the material was forgotten."
+    },
+    {
+      "q": "For which kind of material are the benefits of spacing most robust?",
+      "a": "For verbal material such as vocabulary."
+    }
+  ]
+}

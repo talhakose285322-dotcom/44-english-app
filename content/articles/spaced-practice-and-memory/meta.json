@@ -1,0 +1,63 @@
+{
+  "id": "spaced-practice-and-memory",
+  "category": "psychology",
+  "title": "Why Is Spaced Practice Better Than Cramming?",
+  "summary": "Sınavdan önceki gece ders çalışmak neden işe yaramaz? Unutma eğrisi, aralıklı tekrar ve 317 deneyin ortak sonucu.",
+  "published": "2026-11-29",
+  "license": "Words 44 için özgün olarak yazılmıştır. © Words 44.",
+  "image": {
+    "file": "image.jpg",
+    "alt": "Dönen bir kartotek (kart dizin sistemi); örnek görsel.",
+    "credit": "Asurnipal",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dornbirn-Karteikartenhalter_(index_card_system)_Bank-01ASD.jpg"
+  },
+  "sources": [
+    {
+      "title": "Cepeda et al. (2006), Distributed practice in verbal recall tasks: a review and quantitative synthesis, Psychological Bulletin (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/"
+    },
+    {
+      "title": "Wikipedia: Forgetting curve",
+      "url": "https://en.wikipedia.org/wiki/Forgetting_curve"
+    },
+    {
+      "title": "Wikipedia: Distributed practice",
+      "url": "https://en.wikipedia.org/wiki/Distributed_practice"
+    }
+  ],
+  "vocab": [
+    {
+      "w": "forget",
+      "tr": "unutmak"
+    },
+    {
+      "w": "memory",
+      "tr": "hafıza, bellek"
+    },
+    {
+      "w": "review",
+      "tr": "tekrar etmek, gözden geçirmek"
+    },
+    {
+      "w": "cramming",
+      "tr": "son gece ezber, tıkınırcasına çalışma"
+    },
+    {
+      "w": "retention",
+      "tr": "akılda tutma"
+    },
+    {
+      "w": "interval",
+      "tr": "aralık"
+    },
+    {
+      "w": "retrieval",
+      "tr": "bellekten geri getirme"
+    },
+    {
+      "w": "spacing effect",
+      "tr": "aralıklı öğrenme etkisi"
+    }
+  ]
+}

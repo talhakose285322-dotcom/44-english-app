@@ -1,0 +1,25 @@
+{
+  "id": "spaced-practice-and-memory",
+  "level": "B1",
+  "title": "Why Is Spaced Practice Better Than Cramming?",
+  "paragraphs": [
+    "Many students believe that the best way to prepare for a test is to study for many hours the night before. This habit, often called cramming, feels productive because the information is fresh. Psychologists, however, have known for more than a century that it is not the best way to learn.",
+    "The story begins in 1885, when the German psychologist Hermann Ebbinghaus published a book about memory. He memorised lists of meaningless syllables, such as \"WID\" and \"ZOF\", and tested himself after different delays. When he plotted his scores on a graph, he found what is now called the forgetting curve: memory drops quickly at first and then falls more slowly.",
+    "Ebbinghaus also noticed that repeating material made it easier to keep. Later researchers tested this idea in many different situations. In 2006, a team led by Nicholas Cepeda combined the results of 317 experiments from 184 articles. They concluded that people usually remember more when their study sessions are spread out than when the same amount of study is done in one block.",
+    "This finding is known as the spacing effect. It does not mean that you must study for longer; it means that you should divide the time wisely. For example, you could review new vocabulary after one day, again after a few days and again after a week. The review feels harder when you have partly forgotten the words, but that effort is exactly what makes the memory stronger."
+  ],
+  "questions": [
+    {
+      "q": "What did Ebbinghaus study in 1885?",
+      "a": "How quickly people forget lists of meaningless syllables."
+    },
+    {
+      "q": "How many experiments did the 2006 review combine?",
+      "a": "317 experiments."
+    },
+    {
+      "q": "Why can spaced review feel harder?",
+      "a": "Because you have partly forgotten the material, and remembering it again takes effort."
+    }
+  ]
+}
