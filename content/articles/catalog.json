@@ -1,7 +1,7 @@
 {
   "format": "words44-articles",
   "version": 1,
-  "updated": "2026-11-16",
+  "updated": "2026-12-06",
   "levels": [
     "A1",
     "A2",
@@ -25,6 +25,96 @@
     "other": "Diğer"
   },
   "articles": [
+    {
+      "id": "how-the-body-controls-its-temperature",
+      "category": "health",
+      "title": "How the Body Controls Its Temperature",
+      "summary": "Vücut ısısı nasıl dengede kalır? Hipotalamus, terleme, titreme ve ateşin ardındaki geri bildirim sistemi.",
+      "license": "Words 44 için özgün olarak yazılmıştır. © Words 44.",
+      "published": "2026-12-06",
+      "paragraphs": 4,
+      "levels": {
+        "A1": {
+          "words": 85,
+          "minutes": 1
+        },
+        "A2": {
+          "words": 162,
+          "minutes": 2
+        },
+        "B1": {
+          "words": 228,
+          "minutes": 2
+        },
+        "B2": {
+          "words": 288,
+          "minutes": 2
+        },
+        "C1": {
+          "words": 331,
+          "minutes": 2
+        },
+        "C2": {
+          "words": 359,
+          "minutes": 2
+        }
+      },
+      "image": {
+        "src": "how-the-body-controls-its-temperature/image.jpg",
+        "alt": "Beyaz, dijital bir ateş ölçer (örnek görsel).",
+        "credit": "ajay_suresh",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Digital_Thermometer_(51825721879).jpg"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Thermoregulation",
+          "url": "https://en.wikipedia.org/wiki/Thermoregulation"
+        },
+        {
+          "title": "Wikipedia: Shivering",
+          "url": "https://en.wikipedia.org/wiki/Shivering"
+        },
+        {
+          "title": "Wikipedia: Perspiration",
+          "url": "https://en.wikipedia.org/wiki/Perspiration"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "temperature",
+          "tr": "sıcaklık, ısı"
+        },
+        {
+          "w": "sweat",
+          "tr": "ter; terlemek"
+        },
+        {
+          "w": "shiver",
+          "tr": "titremek"
+        },
+        {
+          "w": "thermostat",
+          "tr": "termostat"
+        },
+        {
+          "w": "evaporation",
+          "tr": "buharlaşma"
+        },
+        {
+          "w": "fever",
+          "tr": "ateş (hastalık belirtisi)"
+        },
+        {
+          "w": "blood vessel",
+          "tr": "kan damarı"
+        },
+        {
+          "w": "humidity",
+          "tr": "nem"
+        }
+      ]
+    },
     {
       "id": "nasa-warns-el-nino-may-rival-1997",
       "category": "news",
