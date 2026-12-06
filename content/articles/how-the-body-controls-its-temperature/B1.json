@@ -1,0 +1,25 @@
+{
+  "id": "how-the-body-controls-its-temperature",
+  "level": "B1",
+  "title": "How the Body Controls Its Temperature",
+  "paragraphs": [
+    "Humans are warm-blooded animals: we keep our inner, or core, temperature at around 37 degrees Celsius, even when the air around us is much hotter or colder. Doctors consider a drop below 35 degrees a sign of dangerous cold, so the body works hard to avoid it.",
+    "The control centre is the hypothalamus, a small area at the base of the brain. It receives information from temperature sensors in the skin and inside the body, compares it with a target value, and sends out instructions. Engineers call this kind of system negative feedback, because every change is pushed back towards the target.",
+    "In the heat, the body widens the blood vessels in the skin so that warm blood can lose heat to the air, and it produces sweat. The cooling comes from evaporation: as sweat turns into vapour, it removes heat from the skin. In very humid air, however, sweat evaporates slowly, so hot, damp weather feels much harder to bear.",
+    "In the cold, the body narrows the skin’s blood vessels to protect the organs inside. If that is not enough, the muscles begin to shiver, and the movement releases heat. A fever follows the same logic, but with a different target: during an infection, the hypothalamus temporarily raises the set point, which is why a person with a fever can feel cold while their temperature is rising."
+  ],
+  "questions": [
+    {
+      "q": "Why does sweating cool the body?",
+      "a": "Evaporating sweat removes heat from the skin."
+    },
+    {
+      "q": "Why is hot, humid weather harder to bear?",
+      "a": "Sweat evaporates slowly in humid air."
+    },
+    {
+      "q": "What changes in the hypothalamus during a fever?",
+      "a": "It temporarily raises the set point."
+    }
+  ]
+}

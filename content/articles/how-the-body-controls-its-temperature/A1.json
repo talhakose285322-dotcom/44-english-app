@@ -1,0 +1,25 @@
+{
+  "id": "how-the-body-controls-its-temperature",
+  "level": "A1",
+  "title": "How the Body Controls Its Temperature",
+  "paragraphs": [
+    "Your body likes to stay warm. Its normal temperature is about 37 degrees Celsius.",
+    "A small part of your brain checks this number. It is called the hypothalamus. It works like a thermostat in a house.",
+    "When you are hot, your skin gets red and you sweat. The water on your skin dries and takes heat away. Then you feel cooler.",
+    "When you are cold, your body shakes. This is called shivering. Your muscles move and make heat. Your body is trying to stay safe."
+  ],
+  "questions": [
+    {
+      "q": "What is the normal body temperature?",
+      "a": "About 37 degrees Celsius."
+    },
+    {
+      "q": "Which part of the brain checks the temperature?",
+      "a": "The hypothalamus."
+    },
+    {
+      "q": "What do muscles do when you shiver?",
+      "a": "They move and make heat."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "how-the-body-controls-its-temperature",
+  "level": "A2",
+  "title": "How the Body Controls Its Temperature",
+  "paragraphs": [
+    "Your body works best when its inside temperature stays close to 37 degrees Celsius. This is true on a hot summer day and on a cold winter night.",
+    "A small part of the brain, called the hypothalamus, acts like a thermostat. Sensors in the skin and in the body send messages to it all the time. If the temperature changes, the hypothalamus tells the body what to do.",
+    "When you are too hot, the blood vessels near your skin become wider, so more warm blood reaches the surface and heat escapes. You also sweat. When sweat dries on the skin, it takes heat away, and that is why you feel cooler.",
+    "When you are too cold, the opposite happens. The blood vessels near the skin become narrower to keep heat inside. Your muscles may also shake quickly, which is called shivering, and this makes extra heat. Of course, people also help their bodies by putting on a coat or drinking something hot."
+  ],
+  "questions": [
+    {
+      "q": "What does the hypothalamus do?",
+      "a": "It works like a thermostat and tells the body what to do."
+    },
+    {
+      "q": "Why does sweating make you cooler?",
+      "a": "Sweat dries on the skin and takes heat away."
+    },
+    {
+      "q": "What happens to the blood vessels near the skin when you are cold?",
+      "a": "They become narrower to keep heat inside."
+    }
+  ]
+}

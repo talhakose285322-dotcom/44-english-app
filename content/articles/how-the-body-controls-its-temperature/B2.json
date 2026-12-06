@@ -1,0 +1,25 @@
+{
+  "id": "how-the-body-controls-its-temperature",
+  "level": "B2",
+  "title": "How the Body Controls Its Temperature",
+  "paragraphs": [
+    "Humans are homeotherms: although the air around us may be freezing or scorching, our core temperature stays remarkably steady at roughly 37 degrees Celsius. Recent studies of healthy adults suggest that the average is slightly lower, close to 36.8 degrees, and normal readings vary from person to person and across the day, being lowest in the small hours of the night and highest in the afternoon.",
+    "The task of keeping this balance falls mainly to the hypothalamus. Thermoreceptors in the skin and in the body’s core send a constant stream of signals to it, and the hypothalamus compares them with a set point. Whenever the two disagree, it triggers a response that pushes the temperature back, a process known as negative feedback. Most of our heat is produced by deep organs such as the liver and the heart, and by working muscles, so the system has to manage a steady supply of warmth.",
+    "When the body overheats, the blood vessels near the skin dilate and sweat glands start to work. Heat leaves the body through radiation, conduction, convection and, above all, evaporation. This last route is the only one that still works when the surrounding air is warmer than the skin, but it depends on the weather: high humidity slows evaporation and therefore limits cooling.",
+    "In the cold, the opposite measures apply. The skin’s blood vessels narrow, and shivering — rapid, involuntary muscle contractions — releases additional heat. Fever illustrates that the set point itself can move: pyrogens released during an infection lead the hypothalamus to raise its target, so the person feels cold and shivers until the body reaches the new level. Thermoregulation is therefore not simply a defence against the environment but a flexible, regulated process."
+  ],
+  "questions": [
+    {
+      "q": "Which routes does the body use to lose heat?",
+      "a": "Radiation, conduction, convection and evaporation."
+    },
+    {
+      "q": "Why does high humidity limit cooling?",
+      "a": "It slows the evaporation of sweat."
+    },
+    {
+      "q": "Why does a person with a fever shiver?",
+      "a": "The hypothalamus has raised the set point, so the body feels cold until it reaches the new level."
+    }
+  ]
+}

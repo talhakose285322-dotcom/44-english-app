@@ -1,0 +1,25 @@
+{
+  "id": "how-the-body-controls-its-temperature",
+  "level": "C2",
+  "title": "How the Body Controls Its Temperature",
+  "paragraphs": [
+    "In humans, as in other homeotherms, the temperature of the body’s core is held within a narrow band around 37 degrees Celsius, however severe the conditions outside. Modern measurements place the mean for healthy adults marginally lower, at roughly 36.8 degrees, and they underline that normality is better described as a distribution than as a single value: it shifts with the circadian cycle, with exertion and from one individual to the next. Readings below 35 degrees are classed as hypothermia, while a pronounced rise above the usual level constitutes hyperthermia.",
+    "The integration of these signals is attributed chiefly to the hypothalamus, notably its preoptic region, whose neurons are themselves temperature-sensitive and which also receive afferent input from thermoreceptors in the skin and the core. Departures from the set point are met with compensatory responses, an arrangement that physiologists characterise as a negative-feedback loop. Since the majority of metabolic heat originates in the deep organs and in contracting skeletal muscle, the mechanism must reconcile a continuous, variable production of heat with the demands of its dissipation.",
+    "Heat is dissipated by radiation, conduction, convection and evaporation, yet their relative contributions are far from constant. Once ambient air exceeds skin temperature, the gradient required for the first three vanishes, and the evaporation of sweat is left as the only effective avenue; its efficacy, however, is contingent on atmospheric humidity. Vasodilation in the skin enhances the delivery of heat to the surface, whereas evaporating sweat cools the skin and the blood beneath it. Where the air is close to saturation, this safeguard is considerably compromised.",
+    "Exposure to cold elicits the converse: cutaneous vasoconstriction conserves heat, and shivering, a reflex involving rapid, involuntary muscle contractions, augments its production. Fever is particularly instructive, since it demonstrates that the reference value is not immutable. Pyrogens released in the course of an immune response elevate the set point, and the organism then behaves as though it were too cold until the higher target is attained. Thermoregulation is accordingly best conceived not as the defence of a fixed number but as the continual, regulated negotiation among heat production, heat loss and a target that can itself be reset."
+  ],
+  "questions": [
+    {
+      "q": "Why is normality described as a distribution rather than a single value?",
+      "a": "Because body temperature shifts with the circadian cycle, exertion and individual differences."
+    },
+    {
+      "q": "Why does evaporation become the only effective route when the air is hotter than the skin?",
+      "a": "The temperature gradient needed for radiation, conduction and convection disappears."
+    },
+    {
+      "q": "What does fever reveal about the reference value?",
+      "a": "That it is not immutable: pyrogens can raise the set point."
+    }
+  ]
+}

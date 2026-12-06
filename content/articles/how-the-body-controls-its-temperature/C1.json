@@ -1,0 +1,25 @@
+{
+  "id": "how-the-body-controls-its-temperature",
+  "level": "C1",
+  "title": "How the Body Controls Its Temperature",
+  "paragraphs": [
+    "Humans are homeotherms: whatever the conditions outside, the temperature of the body’s core is held within a narrow band around 37 degrees Celsius. Contemporary measurements put the average for healthy adults marginally lower, at about 36.8 degrees, and they also reveal that “normal” is a range rather than a single figure, shaped by the time of day, by physical activity and by individual differences. Dropping below 35 degrees is classified as hypothermia, whereas a sharp rise above the usual level is termed hyperthermia.",
+    "Regulation is coordinated by the hypothalamus, whose preoptic area contains neurons that are themselves sensitive to temperature. These cells integrate signals from thermoreceptors in the skin and the core and compare the result with a set point. Any discrepancy triggers a corrective response, which is why physiologists describe the arrangement as a negative-feedback loop. Because the deep organs and working muscles generate most of the body’s heat, the system must continually balance production against loss.",
+    "Heat is shed by radiation, conduction, convection and evaporation. Warm skin cannot radiate heat to air that is hotter than itself, so in a heatwave, evaporation of sweat becomes the sole effective mechanism, and its efficiency is determined largely by humidity. Dilation of cutaneous blood vessels increases the transport of heat to the surface, while sweat that evaporates cools the skin and, in turn, the blood flowing beneath it. When the air is saturated with moisture, this safeguard is weakened considerably.",
+    "Cold elicits the converse: constriction of the skin’s vessels conserves heat, and shivering — involuntary, rapid muscle activity — generates more of it. Fever is instructive because it demonstrates that the target itself is adjustable. Pyrogens produced during an immune response raise the set point, and the body behaves as though it were too cold until it reaches the higher value. Thermoregulation should thus be understood less as the maintenance of a fixed number than as the continual, regulated negotiation between heat production, heat loss and a target that can be shifted."
+  ],
+  "questions": [
+    {
+      "q": "Why is “normal” body temperature described as a range?",
+      "a": "It varies with the time of day, activity and individual differences."
+    },
+    {
+      "q": "When is evaporation the only effective way to lose heat?",
+      "a": "When the air is warmer than the skin."
+    },
+    {
+      "q": "What does fever show about the hypothalamus’s target?",
+      "a": "That the set point can be raised and is not fixed."
+    }
+  ]
+}
