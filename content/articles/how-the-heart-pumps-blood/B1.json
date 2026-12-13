@@ -1,0 +1,25 @@
+{
+  "id": "how-the-heart-pumps-blood",
+  "level": "B1",
+  "title": "How the Heart Pumps Blood",
+  "paragraphs": [
+    "The heart is a muscular organ about the size of a closed fist, and an adult heart weighs roughly 250 to 350 grams. Its job is simple to describe: it pushes blood around the body so that every organ receives oxygen and nutrients.",
+    "To do this, the heart uses four chambers. The right and left atria receive blood, while the right and left ventricles push it out. Four valves, the tricuspid, mitral, pulmonary and aortic valves, open and close with each beat, which stops the blood from flowing backwards.",
+    "In fact, the heart works as two pumps side by side. The right side receives blood with little oxygen from the body and sends it to the lungs, where it picks up oxygen and loses carbon dioxide. The left side then receives this fresh blood and pumps it through the aorta to the rest of the body.",
+    "Each beat starts with an electrical signal from the sinoatrial node, a small area in the upper right atrium that works as the natural pacemaker. In a resting adult, the heart usually beats between 60 and 100 times a minute, and it moves about five litres of blood every minute. These are averages, so the numbers differ from person to person."
+  ],
+  "questions": [
+    {
+      "q": "Which side of the heart sends blood to the lungs?",
+      "a": "The right side."
+    },
+    {
+      "q": "What does the sinoatrial node do?",
+      "a": "It starts each heartbeat with an electrical signal, so it acts as the natural pacemaker."
+    },
+    {
+      "q": "Why are the numbers in the text only averages?",
+      "a": "Because they differ from person to person."
+    }
+  ]
+}

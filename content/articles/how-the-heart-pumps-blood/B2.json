@@ -1,0 +1,25 @@
+{
+  "id": "how-the-heart-pumps-blood",
+  "level": "B2",
+  "title": "How the Heart Pumps Blood",
+  "paragraphs": [
+    "The human heart is a muscular organ roughly the size of a closed fist, with a mass of about 250 to 350 grams in an adult. Although it is small, it must deliver oxygen and nutrients to every tissue in the body, so it never rests for more than a fraction of a second between beats.",
+    "Structurally, the heart is divided into four chambers. The two atria collect incoming blood, whereas the two thicker-walled ventricles generate the force that sends it onwards. Four valves, the tricuspid, mitral, pulmonary and aortic valves, act as one-way doors. They open under pressure and close again immediately afterwards, which prevents blood from leaking backwards.",
+    "It is helpful to think of the heart as two pumps joined together. The right side receives oxygen-poor blood from the body through the large veins known as the venae cavae and sends it to the lungs, where it absorbs oxygen and releases carbon dioxide. This is the pulmonary circuit. The left side receives the oxygen-rich blood and drives it out through the aorta to the rest of the body, which is the systemic circuit. The left ventricle has to push blood much further, which is one reason why its wall is the thickest.",
+    "The rhythm is set by the sinoatrial node, a cluster of specialised cells in the upper right atrium that generates a regular electrical signal. At rest, an adult heart typically beats 60 to 100 times a minute, and its output averages roughly five litres of blood per minute. During exercise, however, that figure can rise considerably, which shows how flexibly the system adapts to demand."
+  ],
+  "questions": [
+    {
+      "q": "Why do the ventricles have thicker walls than the atria?",
+      "a": "They generate the force that pushes blood out of the heart, whereas the atria mainly collect blood."
+    },
+    {
+      "q": "What is the difference between the pulmonary and the systemic circuit?",
+      "a": "The pulmonary circuit carries blood to the lungs, while the systemic circuit carries oxygen-rich blood to the rest of the body."
+    },
+    {
+      "q": "What happens to the heart's output during exercise?",
+      "a": "It can rise considerably."
+    }
+  ]
+}

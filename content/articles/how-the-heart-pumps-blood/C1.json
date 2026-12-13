@@ -1,0 +1,25 @@
+{
+  "id": "how-the-heart-pumps-blood",
+  "level": "C1",
+  "title": "How the Heart Pumps Blood",
+  "paragraphs": [
+    "The human heart is a muscular organ about the size of a closed fist, with an adult mass of roughly 250 to 350 grams. Despite its modest dimensions, it is responsible for supplying oxygen and nutrients to virtually every tissue in the body, and it does so without any prolonged pause, contracting and relaxing in a continuous cycle throughout a person’s life.",
+    "Anatomically, the organ is divided into four chambers. The two upper atria receive returning blood, whereas the two lower ventricles, which have considerably thicker walls, expel it with force. The direction of flow is secured by four valves: the tricuspid and mitral valves lie between the atria and ventricles, while the pulmonary and aortic valves guard the exits from the ventricles. Opening passively under pressure and closing as it falls, they allow blood to move in one direction only.",
+    "Functionally, the heart is best understood as a double pump. The right side collects oxygen-poor blood from the body via the superior and inferior venae cavae and propels it to the lungs, where gas exchange takes place; this constitutes the pulmonary circuit. The left side receives the freshly oxygenated blood and drives it through the aorta to the rest of the body, forming the systemic circuit. Because the latter must overcome far greater resistance, the left ventricle is the most heavily muscled chamber.",
+    "Coordination of this process depends on the sinoatrial node, a cluster of specialised cells in the upper right atrium that generates the electrical impulse initiating each beat. In a resting adult, the rate typically falls between 60 and 100 beats per minute, and cardiac output averages roughly five litres per minute, although these values vary appreciably between individuals and rise sharply during physical exertion."
+  ],
+  "questions": [
+    {
+      "q": "How do the valves ensure one-way flow?",
+      "a": "They open passively under pressure and close as it falls, which prevents blood from flowing backwards."
+    },
+    {
+      "q": "Why is the left ventricle the most heavily muscled chamber?",
+      "a": "Because the systemic circuit offers far greater resistance."
+    },
+    {
+      "q": "What role does the sinoatrial node play?",
+      "a": "It generates the electrical impulse that initiates each heartbeat."
+    }
+  ]
+}
