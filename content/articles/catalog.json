@@ -1,7 +1,7 @@
 {
   "format": "words44-articles",
   "version": 1,
-  "updated": "2026-11-16",
+  "updated": "2026-12-13",
   "levels": [
     "A1",
     "A2",
@@ -25,6 +25,92 @@
     "other": "Diğer"
   },
   "articles": [
+    {
+      "id": "how-the-heart-pumps-blood",
+      "category": "health",
+      "title": "How the Heart Pumps Blood",
+      "summary": "Kalp dört odası, kapakçıkları ve elektrik sinyaliyle kanı nasıl akciğerlere ve tüm vücuda pompalar?",
+      "license": "Words 44 için özgün olarak yazılmıştır. © Words 44.",
+      "published": "2026-12-13",
+      "paragraphs": 4,
+      "levels": {
+        "A1": {
+          "words": 92,
+          "minutes": 1
+        },
+        "A2": {
+          "words": 152,
+          "minutes": 2
+        },
+        "B1": {
+          "words": 207,
+          "minutes": 2
+        },
+        "B2": {
+          "words": 269,
+          "minutes": 2
+        },
+        "C1": {
+          "words": 288,
+          "minutes": 2
+        },
+        "C2": {
+          "words": 315,
+          "minutes": 2
+        }
+      },
+      "image": {
+        "src": "how-the-heart-pumps-blood/image.jpg",
+        "alt": "Kalbin iç yapısını gösteren, kesitli anatomik kalp modeli (örnek görsel).",
+        "credit": "Dguendel",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dresden,_Deutsches_Hygiene-Museum,_anatomisches_Modell,_Herz.jpg"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Heart",
+          "url": "https://en.wikipedia.org/wiki/Heart"
+        },
+        {
+          "title": "NIH NHLBI: The Heart",
+          "url": "https://www.nhlbi.nih.gov/health/heart"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "chamber",
+          "tr": "oda, boşluk"
+        },
+        {
+          "w": "valve",
+          "tr": "kapakçık"
+        },
+        {
+          "w": "oxygen",
+          "tr": "oksijen"
+        },
+        {
+          "w": "muscle",
+          "tr": "kas"
+        },
+        {
+          "w": "lungs",
+          "tr": "akciğerler"
+        },
+        {
+          "w": "beat",
+          "tr": "atış, kalp atımı"
+        },
+        {
+          "w": "pacemaker",
+          "tr": "kalp pili; ritim düzenleyici"
+        },
+        {
+          "w": "blood",
+          "tr": "kan"
+        }
+      ]
+    },
     {
       "id": "nasa-warns-el-nino-may-rival-1997",
       "category": "news",

@@ -1,0 +1,25 @@
+{
+  "id": "how-the-heart-pumps-blood",
+  "level": "A2",
+  "title": "How the Heart Pumps Blood",
+  "paragraphs": [
+    "The heart is a strong muscle about the size of a closed fist. An adult heart weighs roughly 250 to 350 grams. It works without rest, every minute of your life.",
+    "The heart has four chambers. The two upper chambers are called atria, and the two lower chambers are called ventricles. Small doors called valves open and close, so the blood moves in only one direction.",
+    "The blood makes a long trip. First, the right side of the heart sends blood to the lungs. In the lungs, the blood takes in oxygen and gives away carbon dioxide. Then the blood returns to the left side of the heart.",
+    "After that, the left side pushes the blood out to the whole body. A small group of cells in the heart, called the pacemaker, sends the electrical signal for each beat. At rest, an adult heart usually beats 60 to 100 times a minute."
+  ],
+  "questions": [
+    {
+      "q": "What are the two upper chambers called?",
+      "a": "Atria."
+    },
+    {
+      "q": "What do valves do?",
+      "a": "They keep the blood moving in one direction."
+    },
+    {
+      "q": "What does the blood take in at the lungs?",
+      "a": "Oxygen."
+    }
+  ]
+}

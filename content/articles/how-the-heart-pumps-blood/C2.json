@@ -1,0 +1,25 @@
+{
+  "id": "how-the-heart-pumps-blood",
+  "level": "C2",
+  "title": "How the Heart Pumps Blood",
+  "paragraphs": [
+    "The human heart, a muscular organ roughly the size of a closed fist and weighing some 250 to 350 grams in an adult, performs a task out of all proportion to its dimensions: it sustains the delivery of oxygen and nutrients to virtually every tissue in the body, contracting and relaxing in an unbroken cycle for the entirety of a person’s life.",
+    "Its architecture reflects this burden. The organ is partitioned into four chambers: two atria, which receive returning blood, and two ventricles, whose markedly thicker walls generate the force of expulsion. Unidirectional flow is secured by four valves. The tricuspid and mitral valves separate the atria from the ventricles, while the pulmonary and aortic valves guard the ventricular exits. Their operation is entirely passive, opening as pressure builds behind them and closing as it subsides, so that no external control is required.",
+    "Functionally, the heart is most usefully conceived as a double pump arranged in series. The right side receives oxygen-depleted blood via the superior and inferior venae cavae and propels it to the lungs, where carbon dioxide is released and oxygen absorbed; this is the pulmonary circuit. The left side then receives the oxygenated blood and drives it through the aorta into the systemic circuit. Since the latter encounters considerably greater resistance, the left ventricle is, unsurprisingly, the most heavily muscled of the four chambers.",
+    "The orchestration of this sequence rests on the sinoatrial node, a cluster of specialised cells in the upper right atrium whose spontaneous electrical discharge initiates each beat and thereby earns it the designation of natural pacemaker. In a resting adult the rate typically lies between 60 and 100 beats per minute, with cardiac output averaging roughly five litres per minute. Such figures should nevertheless be read as approximations: they differ appreciably between individuals and climb steeply under physical exertion, which illustrates how readily the system accommodates changing demand."
+  ],
+  "questions": [
+    {
+      "q": "Why does the text call the valves' operation 'entirely passive'?",
+      "a": "They open and close in response to changing pressure, with no external control."
+    },
+    {
+      "q": "What does the phrase 'double pump arranged in series' describe?",
+      "a": "Blood passes through the right side and the lungs before entering the left side, which pumps it round the body."
+    },
+    {
+      "q": "Why should the quoted figures be treated as approximations?",
+      "a": "They differ between individuals and rise sharply during exertion."
+    }
+  ]
+}

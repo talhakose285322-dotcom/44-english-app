@@ -1,0 +1,25 @@
+{
+  "id": "how-the-heart-pumps-blood",
+  "level": "A1",
+  "title": "How the Heart Pumps Blood",
+  "paragraphs": [
+    "Your heart is a muscle. It is about the size of your fist. It is in the middle of your chest.",
+    "The heart has four rooms. They are called chambers. Two are at the top and two are at the bottom.",
+    "The right side sends blood to the lungs. There, the blood gets oxygen. Then the blood comes back to the left side.",
+    "The left side sends the blood to the body. The heart does this all day and all night. At rest, it beats about 60 to 100 times a minute."
+  ],
+  "questions": [
+    {
+      "q": "How big is the heart?",
+      "a": "About the size of a fist."
+    },
+    {
+      "q": "How many chambers does the heart have?",
+      "a": "Four."
+    },
+    {
+      "q": "Where does the right side send blood?",
+      "a": "To the lungs."
+    }
+  ]
+}
