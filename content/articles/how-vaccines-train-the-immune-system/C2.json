@@ -1,0 +1,25 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "C2",
+  "title": "How Do Vaccines Train the Immune System?",
+  "paragraphs": [
+    "Humans are bombarded daily by microbes, the overwhelming majority of which the immune system dispatches without fanfare. The predicament arises when a formidable pathogen is met for the first time: the primary response is relatively sluggish, and during that lag the invader can proliferate and inflict considerable harm. Vaccination was conceived to remove precisely this handicap by letting the body rehearse before the real performance.",
+    "Its guiding principle is imitation without disease. Depending on the product, the active component may be a weakened or killed organism, an innocuous fragment such as a surface protein, a detoxified toxin, or genetic instructions that prompt the recipient’s own cells to manufacture a fragment themselves. Whatever form it takes, this antigen is recognised as foreign, and a response is duly mounted.",
+    "During that response, white blood cells generate antibodies, proteins that bind to the pathogen and facilitate its neutralisation, while the immune system retains an enduring record of the encounter. Establishing such immunological memory takes weeks, so protection is by no means instantaneous. When genuine exposure follows, the stored information permits a markedly swifter and more vigorous reaction, often before symptoms have had a chance to become serious.",
+    "The history of the idea is instructive. In May 1796 the English physician Edward Jenner inoculated an eight-year-old boy, James Phipps, with material from a cowpox lesion; the words “vaccine” and “vaccination” derive from the Latin for cow. Smallpox was declared eradicated by the World Health Organization in 1980. Yet the picture is not uniformly rosy: the durability of protection varies widely between vaccines, seasonal formulations must be revised as viruses mutate, and live attenuated products are generally unsuitable for the immunocompromised. Vaccination is thus no panacea against infection, but its capacity to avert severe illness remains among the most consequential achievements of public health."
+  ],
+  "questions": [
+    {
+      "q": "What is the guiding principle of vaccination?",
+      "a": "Imitating an infection without causing the disease."
+    },
+    {
+      "q": "Why is protection not instantaneous?",
+      "a": "Establishing immunological memory takes weeks."
+    },
+    {
+      "q": "When was smallpox declared eradicated?",
+      "a": "In 1980."
+    }
+  ]
+}

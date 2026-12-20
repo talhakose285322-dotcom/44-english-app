@@ -1,0 +1,25 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "B1",
+  "title": "How Do Vaccines Train the Immune System?",
+  "paragraphs": [
+    "Our bodies are constantly exposed to viruses and bacteria. The immune system, a network of cells, tissues and proteins, usually stops them, but when it meets a germ for the first time it reacts slowly, and in the meantime the germ can make us seriously ill. Vaccines are designed to solve this problem.",
+    "A vaccine works by imitating an infection without causing the disease. Depending on the type, it may contain a weakened or killed germ, a harmless piece of one, or genetic instructions that tell our own cells to make a small part of the germ. The immune system recognises this part as foreign and begins to respond.",
+    "In that response, white blood cells produce antibodies, proteins that attach to the germ and help to destroy it. Just as importantly, the immune system stores a memory of the germ. This takes several weeks, which is why a person can still become ill soon after being vaccinated. Later, if the real germ enters the body, the stored memory allows a much faster and stronger reaction.",
+    "How long protection lasts depends on the vaccine. Some, such as those given against measles and chickenpox, can protect for many years, while others need booster doses. Vaccines against influenza are updated every year because the virus changes. Vaccinated people can still become infected, but they are far less likely to become seriously ill."
+  ],
+  "questions": [
+    {
+      "q": "What is the main idea of a vaccine?",
+      "a": "It imitates an infection so the body learns without getting the disease."
+    },
+    {
+      "q": "Why can someone still become ill soon after vaccination?",
+      "a": "Building protection takes several weeks."
+    },
+    {
+      "q": "Why is the flu vaccine updated every year?",
+      "a": "Because the influenza virus changes."
+    }
+  ]
+}

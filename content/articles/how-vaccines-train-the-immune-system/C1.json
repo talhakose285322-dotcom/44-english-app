@@ -1,0 +1,25 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "C1",
+  "title": "How Do Vaccines Train the Immune System?",
+  "paragraphs": [
+    "Our bodies are exposed to countless microbes every day, and the immune system usually disposes of them without our noticing. The predicament arises when it encounters a dangerous pathogen for the first time: the initial response is comparatively sluggish, and in that interval the pathogen can multiply and inflict considerable damage. Vaccination was devised to remove this handicap by allowing the body to rehearse in advance.",
+    "Its underlying principle is to mimic an infection without causing the disease. Depending on the product, the active ingredient may be a weakened or killed organism, a harmless fragment such as a surface protein, a toxin rendered non-toxic, or genetic instructions that prompt the recipient’s own cells to manufacture a fragment themselves. Whatever its form, the immune system registers this antigen as foreign and mounts a response.",
+    "In the course of that response, white blood cells produce antibodies, proteins that bind to the pathogen and help to neutralise it, while the immune system retains a lasting record of what it has met. Establishing this memory takes weeks, which is why protection is not instantaneous. Upon genuine exposure, the stored information enables a markedly faster and stronger reaction, frequently before symptoms become serious.",
+    "The strength and durability of protection vary considerably. Live attenuated vaccines, such as those against measles and chickenpox, typically require two doses and may confer protection lasting decades, although they are generally unsuitable for people with compromised immunity. Non-live vaccines usually demand additional doses and periodic boosters, and seasonal vaccines must be reformulated as viruses mutate. Vaccination is therefore not an absolute guarantee against infection; rather, its principal merit lies in making severe illness far less likely, an effect the World Health Organization estimates saves more than four million lives annually among children alone."
+  ],
+  "questions": [
+    {
+      "q": "Why is the first encounter with a pathogen risky?",
+      "a": "The initial immune response is slow, so the pathogen can multiply meanwhile."
+    },
+    {
+      "q": "What is an antigen in this context?",
+      "a": "The fragment or weakened form of a germ that the immune system registers as foreign."
+    },
+    {
+      "q": "What is vaccination’s principal merit according to the text?",
+      "a": "It makes severe illness far less likely."
+    }
+  ]
+}

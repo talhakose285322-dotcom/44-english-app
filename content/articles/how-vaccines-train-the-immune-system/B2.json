@@ -1,0 +1,25 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "B2",
+  "title": "How Do Vaccines Train the Immune System?",
+  "paragraphs": [
+    "Every day our bodies are exposed to viruses and bacteria, and most of the time the immune system deals with them unnoticed. The difficulty arises when it meets a dangerous germ for the first time: its response is relatively slow, and during that delay the germ can multiply and cause serious harm. Vaccination was developed to remove this disadvantage by letting the body practise in advance.",
+    "The principle is to imitate an infection without causing the disease. Depending on the vaccine, the ingredient may be a weakened or killed germ, a harmless fragment such as a surface protein, an inactivated toxin, or genetic instructions that prompt our own cells to produce a fragment themselves. Whatever the form, the immune system registers it as foreign and mounts a response.",
+    "During this response, white blood cells produce antibodies that bind to the germ and help to neutralise it, and the immune system retains a record of what it has encountered. Building this memory takes weeks, so a person is not fully protected immediately after an injection. When the real germ appears later, the stored information allows the body to react far more quickly, often before any serious symptoms develop.",
+    "The strength and duration of protection vary considerably. Live weakened vaccines, such as those against measles and chickenpox, generally need only two doses and can protect for decades, though they are unsuitable for people with weakened immune systems. Vaccines that contain no live germ usually require several doses and boosters, and seasonal vaccines must be reformulated because viruses mutate. Even then, vaccination does not guarantee that no infection will occur; its main benefit is that infected people are much less likely to fall seriously ill."
+  ],
+  "questions": [
+    {
+      "q": "What problem does vaccination solve?",
+      "a": "The immune system is slow the first time it meets a dangerous germ."
+    },
+    {
+      "q": "Why are some people not given live weakened vaccines?",
+      "a": "Their immune systems are weakened, so these vaccines may be unsuitable."
+    },
+    {
+      "q": "What is the main benefit if an infection still happens?",
+      "a": "The person is much less likely to become seriously ill."
+    }
+  ]
+}
