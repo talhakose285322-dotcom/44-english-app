@@ -1,0 +1,25 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "A1",
+  "title": "How Do Vaccines Train the Immune System?",
+  "paragraphs": [
+    "Germs can make us ill. Our body has a team to fight them. This team is the immune system.",
+    "A vaccine is a safe lesson for this team. It shows the body a weak or small part of a germ. It cannot make you very ill.",
+    "The body learns from the lesson. It makes special proteins called antibodies. It also keeps a memory of the germ.",
+    "Later, the real germ may come. The body knows it and acts fast. So you stay healthy. Vaccines save millions of lives."
+  ],
+  "questions": [
+    {
+      "q": "What is a vaccine?",
+      "a": "A safe lesson for the immune system."
+    },
+    {
+      "q": "What are antibodies?",
+      "a": "Special proteins that fight germs."
+    },
+    {
+      "q": "What does the body keep after the lesson?",
+      "a": "A memory of the germ."
+    }
+  ]
+}

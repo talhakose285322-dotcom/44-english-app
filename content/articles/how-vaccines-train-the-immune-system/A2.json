@@ -1,0 +1,25 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "A2",
+  "title": "How Do Vaccines Train the Immune System?",
+  "paragraphs": [
+    "Every day, germs such as viruses and bacteria try to enter our bodies. The immune system, a network of cells and proteins, protects us. When it meets a new germ, it needs time to learn how to fight it.",
+    "A vaccine gives the immune system a safe lesson before the real danger arrives. It may contain a weakened or killed germ, or only a small piece of one. These parts cannot cause the serious illness, but the body still reacts to them.",
+    "After a vaccine, white blood cells make antibodies, which are proteins that find and stop the germ. Your body also stores a memory of the germ. This process can take a few weeks, so protection does not start on the first day.",
+    "If the real germ arrives later, the body remembers it and answers quickly. Some vaccines need extra doses, called boosters, because protection can become weaker with time. The World Health Organization says that childhood vaccines save more than four million lives every year."
+  ],
+  "questions": [
+    {
+      "q": "What may a vaccine contain?",
+      "a": "A weakened or killed germ, or a small piece of one."
+    },
+    {
+      "q": "Why does protection not start on the first day?",
+      "a": "The body needs a few weeks to react and build a memory."
+    },
+    {
+      "q": "What is a booster?",
+      "a": "An extra dose that helps protection last."
+    }
+  ]
+}

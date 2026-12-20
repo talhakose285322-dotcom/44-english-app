@@ -1,0 +1,63 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "category": "health",
+  "title": "How Do Vaccines Train the Immune System?",
+  "summary": "Aşılar bağışıklık sistemine nasıl ders verir? Antijen, antikor, bağışıklık belleği, rapel dozlar ve Jenner’ın hikâyesi.",
+  "published": "2026-12-20",
+  "license": "Words 44 için özgün olarak yazılmıştır. © Words 44.",
+  "image": {
+    "file": "image.jpg",
+    "alt": "1917 tarihli, etiketli eski bir cam aşı ampulü (örnek görsel).",
+    "credit": "Wellcome Collection",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Glass_ampoule_of_dysentery_vaccine,_Paris,_France,_1917_Wellcome_L0058270.jpg"
+  },
+  "sources": [
+    {
+      "title": "CDC: Explaining How Vaccines Work",
+      "url": "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html"
+    },
+    {
+      "title": "WHO: Vaccines and immunization – what is vaccination?",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
+    },
+    {
+      "title": "Wikipedia: Edward Jenner",
+      "url": "https://en.wikipedia.org/wiki/Edward_Jenner"
+    }
+  ],
+  "vocab": [
+    {
+      "w": "vaccine",
+      "tr": "aşı"
+    },
+    {
+      "w": "immune system",
+      "tr": "bağışıklık sistemi"
+    },
+    {
+      "w": "antibody",
+      "tr": "antikor"
+    },
+    {
+      "w": "germ",
+      "tr": "mikrop"
+    },
+    {
+      "w": "memory",
+      "tr": "bellek, hafıza"
+    },
+    {
+      "w": "booster",
+      "tr": "güçlendirici doz"
+    },
+    {
+      "w": "weakened",
+      "tr": "zayıflatılmış"
+    },
+    {
+      "w": "protection",
+      "tr": "korunma, koruma"
+    }
+  ]
+}
