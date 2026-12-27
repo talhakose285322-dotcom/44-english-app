@@ -1,0 +1,59 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "C2",
+  "title": "How Vaccines Train the Immune System",
+  "paragraphs": [
+    "Adaptive immunity is beset by an inconvenient paradox: it acquires its expertise principally through exposure to the very agents it is meant to repel, and that first, unrehearsed encounter can prove costly. Vaccination may be understood as a means of staging the rehearsal in advance, presenting the immune system with a faithful but harmless likeness of the pathogen so that the decisive learning occurs under controlled conditions.",
+    "The likeness takes the form of an antigen, a molecule identified as foreign, and its delivery has diversified remarkably: live attenuated organisms, inactivated whole microbes, purified surface proteins, detoxified toxins and, most recently, genetic instructions that commission the recipient’s own cells to synthesise a single protein. In every case the antigen in isolation cannot produce the disease itself; the brief, usually mild reactions that sometimes follow are, if anything, evidence of the response operating as intended.",
+    "Recognition of the antigen provokes the production of antibodies and, of greater consequence for lasting protection, of memory cells. Their durability, which can span decades, accounts for the swifter and more vigorous reaction to any later exposure, one that frequently suppresses the infection before symptoms emerge. Immunity is not instantaneous, however; it generally takes one to two weeks to mature, so infection soon after vaccination is not inconceivable, and because memory can attenuate with time, certain vaccines are given in a series or reinforced by boosters.",
+    "The underlying principle is far from new. Edward Jenner’s employment of cowpox material in 1796 against smallpox gave the practice its name, derived from the Latin for cow, and a concerted global effort culminated in the World Health Organization’s certification of smallpox as eradicated in 1980. Vaccination also carries a collective dividend: once immunity is sufficiently widespread, outbreaks struggle to take hold, and infants and others who cannot be vaccinated are sheltered indirectly, although the proportion needed to achieve this is contingent on how readily the disease is transmitted."
+  ],
+  "questions": [
+    {
+      "q": "What paradox does the passage describe?",
+      "a": "Immunity is learned mainly by exposure to the agents it must repel, and that first exposure can be costly."
+    },
+    {
+      "q": "What does a mild reaction after vaccination suggest?",
+      "a": "That the immune response is working as intended."
+    },
+    {
+      "q": "What determines the proportion of immune people needed for collective protection?",
+      "a": "How readily the disease is transmitted."
+    }
+  ],
+  "vocab": [
+    {
+      "w": "paradox",
+      "tr": "paradoks"
+    },
+    {
+      "w": "rehearsal",
+      "tr": "prova, ön alıştırma"
+    },
+    {
+      "w": "synthesise",
+      "tr": "sentezlemek, üretmek"
+    },
+    {
+      "w": "durability",
+      "tr": "dayanıklılık, kalıcılık"
+    },
+    {
+      "w": "culminate in",
+      "tr": "…le sonuçlanmak"
+    },
+    {
+      "w": "contingent on",
+      "tr": "…e bağlı"
+    },
+    {
+      "w": "indirectly",
+      "tr": "dolaylı olarak"
+    },
+    {
+      "w": "collective",
+      "tr": "toplu, ortak"
+    }
+  ]
+}

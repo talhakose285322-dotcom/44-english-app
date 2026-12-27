@@ -1,0 +1,51 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "A2",
+  "title": "How Vaccines Train the Immune System",
+  "paragraphs": [
+    "Every day, germs try to enter our bodies. The immune system is the group of cells and organs that protects us. When it meets a new germ, it needs time to learn how to fight it.",
+    "A vaccine gives the body a safe lesson. It may contain a weak germ, a dead germ, or only a small piece of one. Because the vaccine cannot cause the real illness, the body can practise without any danger.",
+    "During this practice, the body makes antibodies, which are proteins that attach to the germ. It also keeps special memory cells. These cells can stay in the body for many years.",
+    "If the real germ enters later, the memory cells wake up quickly and the body answers within a short time. When many people in a town are vaccinated, the germ spreads less. This also protects babies and people who cannot have a vaccine."
+  ],
+  "questions": [
+    {
+      "q": "What can a vaccine contain?",
+      "a": "A weak germ, a dead germ, or a small piece of one."
+    },
+    {
+      "q": "What are antibodies?",
+      "a": "Proteins that attach to the germ."
+    },
+    {
+      "q": "Why does the germ spread less in a town?",
+      "a": "Because many people are vaccinated."
+    }
+  ],
+  "vocab": [
+    {
+      "w": "cell",
+      "tr": "hücre"
+    },
+    {
+      "w": "practise",
+      "tr": "pratik yapmak, alıştırma yapmak"
+    },
+    {
+      "w": "memory cell",
+      "tr": "hafıza hücresi"
+    },
+    {
+      "w": "attach",
+      "tr": "yapışmak, tutunmak"
+    },
+    {
+      "w": "spread",
+      "tr": "yayılmak"
+    },
+    {
+      "w": "protect",
+      "tr": "korumak"
+    }
+  ]
+}

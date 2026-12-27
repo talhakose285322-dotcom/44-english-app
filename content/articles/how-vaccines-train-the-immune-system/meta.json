@@ -1,0 +1,63 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "category": "health",
+  "title": "How Vaccines Train the Immune System",
+  "summary": "Aşılar bağışıklık sistemini nasıl eğitir? Antijen, antikor, hafıza hücreleri, Jenner’in çiçek aşısı ve toplumsal korumanın hikâyesi.",
+  "published": "2026-12-27",
+  "license": "Words 44 için özgün olarak yazılmıştır. © Words 44.",
+  "sources": [
+    {
+      "title": "WHO – Vaccines and immunization: What is vaccination?",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
+    },
+    {
+      "title": "Wikipedia – Vaccine",
+      "url": "https://en.wikipedia.org/wiki/Vaccine"
+    },
+    {
+      "title": "Wikipedia – Smallpox",
+      "url": "https://en.wikipedia.org/wiki/Smallpox"
+    }
+  ],
+  "image": {
+    "file": "image.jpg",
+    "alt": "Edward Jenner’in James Northcote tarafından yapılmış portresi (örnek görsel).",
+    "credit": "James Northcote",
+    "license": "Kamu malı",
+    "source": "https://commons.wikimedia.org/wiki/File:Edward_Jenner_by_James_Northcote.jpg"
+  },
+  "vocab": [
+    {
+      "w": "antigen",
+      "tr": "antijen"
+    },
+    {
+      "w": "pathogen",
+      "tr": "patojen, hastalık yapıcı mikrop"
+    },
+    {
+      "w": "inactivated",
+      "tr": "etkisizleştirilmiş"
+    },
+    {
+      "w": "booster",
+      "tr": "hatırlatma dozu"
+    },
+    {
+      "w": "derive from",
+      "tr": "…den türemek"
+    },
+    {
+      "w": "outbreak",
+      "tr": "salgın"
+    },
+    {
+      "w": "threshold",
+      "tr": "eşik"
+    },
+    {
+      "w": "certify",
+      "tr": "onaylamak, belgelemek"
+    }
+  ]
+}
