@@ -1,0 +1,55 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "B1",
+  "title": "How Vaccines Train the Immune System",
+  "paragraphs": [
+    "The immune system is the body’s defence against infections. When a germ enters the body for the first time, the system needs days or even weeks to recognise it and to build an effective answer. During that time, a person can become seriously ill.",
+    "A vaccine removes much of this delay. It contains something that looks like the germ, such as a weakened or killed microbe, a harmless piece of its surface, or instructions that let the body’s own cells make that piece. The immune system treats it as a foreign object, attacks it and, most importantly, remembers it.",
+    "This memory comes from special cells. Some of them produce antibodies, which are proteins that stick to the germ and help to destroy it. Others stay in the body for years and react quickly if the same germ returns, so the real infection is often stopped before it causes illness. Some vaccines need more than one dose to build a strong memory.",
+    "The idea is old. In 1796, the English doctor Edward Jenner used material from cowpox, a mild disease, to protect a boy from smallpox. The word “vaccine” comes from the Latin word for cow. Smallpox was declared eradicated in 1980. Today, vaccines also create community protection: when most people are vaccinated, a disease finds it difficult to spread, and those who cannot be vaccinated are safer."
+  ],
+  "questions": [
+    {
+      "q": "Why can a person become ill the first time a germ enters the body?",
+      "a": "The immune system needs days or weeks to recognise the germ and build an answer."
+    },
+    {
+      "q": "What do some immune cells do after vaccination?",
+      "a": "They stay in the body for years and react quickly if the germ returns."
+    },
+    {
+      "q": "What did Edward Jenner use in 1796?",
+      "a": "Material from cowpox, to protect a boy from smallpox."
+    }
+  ],
+  "vocab": [
+    {
+      "w": "infection",
+      "tr": "enfeksiyon"
+    },
+    {
+      "w": "recognise",
+      "tr": "tanımak, fark etmek"
+    },
+    {
+      "w": "weakened",
+      "tr": "zayıflatılmış"
+    },
+    {
+      "w": "foreign",
+      "tr": "yabancı"
+    },
+    {
+      "w": "dose",
+      "tr": "doz"
+    },
+    {
+      "w": "eradicated",
+      "tr": "tamamen yok edilmiş"
+    },
+    {
+      "w": "community protection",
+      "tr": "toplumsal koruma"
+    }
+  ]
+}

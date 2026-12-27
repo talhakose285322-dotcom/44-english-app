@@ -1,0 +1,59 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "C1",
+  "title": "How Vaccines Train the Immune System",
+  "paragraphs": [
+    "The adaptive immune system confronts a structural dilemma: it learns about a pathogen chiefly by encountering it, and that initial encounter may be dangerous. Vaccination resolves the dilemma by presenting the immune system with a harmless representation of the pathogen, so that the costly first lesson takes place under controlled conditions.",
+    "What the body is shown is an antigen, a molecule recognised as foreign. Formulations differ considerably: live attenuated microbes, inactivated whole organisms, purified surface proteins, detoxified toxins and, more recently, genetic instructions that direct the recipient’s own cells to manufacture one protein. In each case the antigen alone cannot cause the disease, though transient, mild reactions are not unusual and reflect the immune system doing precisely what it is meant to do.",
+    "The recognition of an antigen triggers the production of antibodies and, more importantly for long-term protection, of memory cells. Their persistence, which may extend for decades, explains why a subsequent exposure is typically met with a faster and larger response, frequently before symptoms appear. Full protection normally takes one to two weeks to develop, so infection shortly after vaccination remains possible, and the waning of memory is the reason some vaccines are administered in several doses or reinforced by boosters.",
+    "The concept has a lengthy pedigree. Edward Jenner’s use of cowpox material in 1796 to guard against smallpox gave the procedure its name, from the Latin for cow, and a global campaign led the World Health Organization to certify smallpox as eradicated in 1980. Beyond the individual, vaccination generates collective benefits: as immunity becomes widespread, outbreaks find it harder to gain a foothold, thereby indirectly protecting infants and others who cannot be vaccinated. The precise proportion required, it should be noted, depends on how contagious each disease is."
+  ],
+  "questions": [
+    {
+      "q": "What dilemma does vaccination resolve?",
+      "a": "The immune system learns mainly by meeting a pathogen, and that first meeting can be dangerous."
+    },
+    {
+      "q": "Why can infection still occur shortly after vaccination?",
+      "a": "Full protection normally takes one to two weeks to develop."
+    },
+    {
+      "q": "Why does the proportion of immune people needed differ between diseases?",
+      "a": "It depends on how contagious each disease is."
+    }
+  ],
+  "vocab": [
+    {
+      "w": "dilemma",
+      "tr": "ikilem"
+    },
+    {
+      "w": "attenuated",
+      "tr": "zayıflatılmış"
+    },
+    {
+      "w": "transient",
+      "tr": "geçici"
+    },
+    {
+      "w": "persistence",
+      "tr": "kalıcılık, sürüp gitme"
+    },
+    {
+      "w": "wane",
+      "tr": "azalmak, zayıflamak"
+    },
+    {
+      "w": "pedigree",
+      "tr": "köken, geçmiş"
+    },
+    {
+      "w": "contagious",
+      "tr": "bulaşıcı"
+    },
+    {
+      "w": "foothold",
+      "tr": "tutunacak yer"
+    }
+  ]
+}

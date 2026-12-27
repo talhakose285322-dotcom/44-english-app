@@ -1,0 +1,51 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "A1",
+  "title": "How Vaccines Train the Immune System",
+  "paragraphs": [
+    "Our body has an immune system. It fights germs that make us ill. It works like a team of small guards.",
+    "A vaccine shows the body a weak or dead part of a germ. This part cannot make us ill. The body sees it and learns.",
+    "The body makes antibodies. Antibodies are small proteins that fight the germ. The body also remembers the germ.",
+    "Later, the real germ may come. The body knows it and acts fast. Often we do not get ill. Vaccines also help people near us."
+  ],
+  "questions": [
+    {
+      "q": "What does a vaccine show the body?",
+      "a": "A weak or dead part of a germ."
+    },
+    {
+      "q": "What do antibodies do?",
+      "a": "They fight the germ."
+    },
+    {
+      "q": "Who else can a vaccine help?",
+      "a": "People near us."
+    }
+  ],
+  "vocab": [
+    {
+      "w": "immune system",
+      "tr": "bağışıklık sistemi"
+    },
+    {
+      "w": "germ",
+      "tr": "mikrop"
+    },
+    {
+      "w": "vaccine",
+      "tr": "aşı"
+    },
+    {
+      "w": "antibody",
+      "tr": "antikor"
+    },
+    {
+      "w": "protein",
+      "tr": "protein"
+    },
+    {
+      "w": "weak",
+      "tr": "zayıf"
+    }
+  ]
+}

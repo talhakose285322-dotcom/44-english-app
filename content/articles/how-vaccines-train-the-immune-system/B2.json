@@ -1,0 +1,59 @@
+{
+  "id": "how-vaccines-train-the-immune-system",
+  "level": "B2",
+  "title": "How Vaccines Train the Immune System",
+  "paragraphs": [
+    "The immune system has a basic difficulty: it can only learn about a dangerous microbe by meeting it, and that first meeting can be costly. During the days or weeks that the body needs to recognise a new germ and prepare a targeted answer, the infection may spread widely. Vaccines are designed to hold that first, risky lesson in a safe form.",
+    "Every vaccine contains an antigen, a molecule that the immune system can identify as foreign. Depending on the type, it may be a weakened live microbe, a killed one, a purified surface protein, an inactivated toxin, or genetic instructions that tell our own cells to produce a single protein. None of these can cause the full disease, although mild, short-lived side effects such as a sore arm are common.",
+    "Once the antigen is detected, the immune system produces antibodies and, crucially, memory cells. These remain in the body, sometimes for decades, and allow a much faster and stronger response when the real pathogen appears. It takes roughly one to two weeks for this protection to develop fully, which is why someone can still catch an infection shortly after being vaccinated. Some vaccines require several doses or later boosters because the memory fades over time.",
+    "The principle has a long history. In 1796, Edward Jenner showed that material from cowpox could protect against smallpox, and the word “vaccine” derives from the Latin for cow. By 1980, after a global campaign, the World Health Organization certified smallpox as eradicated. Vaccination also works at the level of society: when enough people are immune, an outbreak struggles to start, which indirectly shields babies and others who cannot be vaccinated, although the exact threshold varies from disease to disease."
+  ],
+  "questions": [
+    {
+      "q": "What problem do vaccines solve?",
+      "a": "They let the immune system have its first, risky lesson about a germ in a safe form."
+    },
+    {
+      "q": "Why can someone still catch an infection soon after vaccination?",
+      "a": "Full protection takes about one to two weeks to develop."
+    },
+    {
+      "q": "Why does the level of protection in a society matter?",
+      "a": "When enough people are immune, outbreaks struggle to spread, which protects those who cannot be vaccinated."
+    }
+  ],
+  "vocab": [
+    {
+      "w": "antigen",
+      "tr": "antijen"
+    },
+    {
+      "w": "pathogen",
+      "tr": "patojen, hastalık yapıcı mikrop"
+    },
+    {
+      "w": "inactivated",
+      "tr": "etkisizleştirilmiş"
+    },
+    {
+      "w": "booster",
+      "tr": "hatırlatma dozu"
+    },
+    {
+      "w": "derive from",
+      "tr": "…den türemek"
+    },
+    {
+      "w": "outbreak",
+      "tr": "salgın"
+    },
+    {
+      "w": "threshold",
+      "tr": "eşik"
+    },
+    {
+      "w": "certify",
+      "tr": "onaylamak, belgelemek"
+    }
+  ]
+}
